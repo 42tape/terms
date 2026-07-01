@@ -4,9 +4,10 @@ remote_theme: mmistakes/minimal-mistakes
 plugins:
   - jekyll-include-cache
 
+title: 42Tape
 logo: "/assets/images/logo_white_width.png"
 masthead_title: " "
-description: 42Tape 서비스 이용약관, 개인정보처리방침, 환불 및 결제 정책
+description: 42Tape 서비스 이용약관, 개인정보처리방침, 환불 및 결제 정책, 공지사항
 url: "https://42tape.com"
 
 # 검색 활성화
@@ -17,6 +18,12 @@ search_provider: lunr
 # 사이트 설정
 minimal_mistakes_skin: "default"
 locale: "ko-KR"
+
+# 공지사항 컬렉션
+collections:
+  notices:
+    output: true
+    permalink: /notices/:name/
 
 # 메인 사이트로 돌아가기 링크
 breadcrumbs: false
