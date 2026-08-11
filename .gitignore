@@ -1,8 +1,14 @@
+# Jekyll 빌드 산출물 (로컬 렌더링)
 _site/
 .jekyll-cache/
 .sass-cache/
 .jekyll-metadata
-.bundle/
-vendor/bundle/
 
+# Bundler / 로컬 Ruby 환경 (자동 생성)
+.bundle/
+vendor/
+.ruby-version
+Gemfile.lock
+
+# OS
 .DS_Store
