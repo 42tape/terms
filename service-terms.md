@@ -7,7 +7,7 @@ toc_sticky: true
 **최종 업데이트**: 2026.12.30  
 **시행일**: 2027.01.07
 
-> 이 약관은 2027년 1월 7일부터 시행합니다. 2027년 1월 6일까지는 [기존 약관](https://github.com/42tape/terms/blob/32d3677/service-terms.md)이 적용됩니다. 바뀐 내용은 [개정 안내](https://terms.42tape.com/notices/2026-12-30-terms-revision/)에서 확인할 수 있습니다.
+> 이 약관은 2027년 1월 7일부터 시행합니다. 2027년 1월 6일까지는 [기존 약관](https://github.com/42tape/terms/blob/32d3677/service-terms.md){:target="_blank" rel="noopener"}이 적용됩니다. 바뀐 내용은 [개정 안내](https://terms.42tape.com/notices/2026-12-30-terms-revision/){:target="_blank" rel="noopener"}에서 확인할 수 있습니다.
 
 본 약관은 주식회사 42테이프(이하 “회사”)가 제공하는 클라우드 스토리지 서비스(이하 “서비스”) 이용과 관련하여 회사와 이용자 간의 권리·의무 및 책임 사항을 규정합니다.
 

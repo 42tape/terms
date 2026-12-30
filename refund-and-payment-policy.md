@@ -7,7 +7,7 @@ toc_sticky: true
 **최종 업데이트**: 2026.12.30  
 **시행일**: 2027.01.07
 
-> 이 정책은 2027년 1월 7일부터 시행합니다. 2027년 1월 6일까지는 [기존 정책](https://github.com/42tape/terms/blob/32d3677/refund-and-payment-policy.md)이 적용됩니다. 바뀐 내용은 [개정 안내](https://terms.42tape.com/notices/2026-12-30-terms-revision/)에서 확인할 수 있습니다.
+> 이 정책은 2027년 1월 7일부터 시행합니다. 2027년 1월 6일까지는 [기존 정책](https://github.com/42tape/terms/blob/32d3677/refund-and-payment-policy.md){:target="_blank" rel="noopener"}이 적용됩니다. 바뀐 내용은 [개정 안내](https://terms.42tape.com/notices/2026-12-30-terms-revision/){:target="_blank" rel="noopener"}에서 확인할 수 있습니다.
 
 본 정책은 주식회사 42Tape(이하 “회사”)가 제공하는 구독형 클라우드 스토리지 서비스(이하 “서비스”) 이용과 관련하여, 결제, 자동갱신, 청약철회, 환불, 추가 용량(Add-on) 정산 방식에 관한 기준을 규정합니다.
 
