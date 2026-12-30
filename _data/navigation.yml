@@ -3,6 +3,8 @@ main:
     url: /
   - title: "공지사항"
     url: /notices
+  - title: "요금제 안내"
+    url: /plans
   - title: "서비스 이용약관"
     url: /service-terms
   - title: "개인정보처리방침"
